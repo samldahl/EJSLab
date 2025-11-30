@@ -1,0 +1,11 @@
+p {
+    font-weight: bold;
+}
+
+p #good {
+    color: green
+}
+
+p #bad {
+    color: red
+}

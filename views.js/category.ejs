@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= category %></title>
+</head>
+<body>
+  <%- include('./partials/nav') %>
+  
+  <h1><%= category %></h1>
+
+  <% filteredMenu.forEach(function(item) { %>
+    <div>
+      <h3><%= item.name %></h3>
+      <p><strong>Price:</strong> $<%= item.price %></p>
+      <p><strong>Rating:</strong> <%= item.rating %> stars</p>
+      <p><strong>Details:</strong> <%= item.details %></p>
+      <hr>
+    </div>
+  <% }); %>
+
+</body>
+</html>
